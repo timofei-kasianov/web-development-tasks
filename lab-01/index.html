@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Навчальний портал групи КІУКІ-24-1</title>
+</head>
+<body>
+  <header>
+    <h1>Навчальний портал групи КІУКІ-24-1</h1>
+    <p>Навчальні матеріали та інформація про студентів.</p>
+    <nav>
+      <a href="index.html">Головна</a> |
+      <a href="materials.html#physics">Матеріали з фізики</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Формула Ейнштейна</h2>
+      <p lang="en"><strong><i>E=mc<sup>2</sup></i></strong>, where <b>E</b> - energy of the object,<br>
+        <b>m</b> - it's mass, <b>c</b> - speed of light in<br>
+        vacuum, equals to 299 792 458 <i>m/s</i></p>
+      <p>Додаткові позначення: E<sub>0</sub> &mdash; енергія спокою; &alpha; &lt; &beta;.</p>
+    </section>
+    <section>
+      <h2>Студенти групи</h2>
+      <label for="student">Оберіть студента:</label>
+      <select id="student" name="student">
+        <option value="kasianov">Касьянов Тимофій Володимирович</option>
+        <option value="kovalenko">Коваленко Олена</option>
+        <option value="shevchenko">Шевченко Андрій</option>
+      </select>
+    </section>
+    <section>
+      <h2>Зміст навчального посібника</h2>
+      <table>
+        <caption>College Physics 2e (OpenStax / Expert TA), фрагмент</caption>
+        <thead>
+          <tr><th scope="col">Назва розділу</th><th scope="col">Сторінка</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1.1 Вступ до фізики</td><td>5</td></tr>
+          <tr><td>1.2 Фізичні величини та одиниці</td><td>15</td></tr>
+          <tr><td>2.1 Переміщення</td><td>37</td></tr>
+          <tr><td>2.3 Час і швидкість</td><td>42</td></tr>
+          <tr><td>2.4 Прискорення</td><td>47</td></tr>
+        </tbody>
+      </table>
+      <p>Джерело: <a href="https://theexpertta.com/college-physics-2e/">зміст книги</a>.</p>
+    </section>
+    <section>
+      <h2>Інформація про студента</h2>
+      <form action="index.html" method="get">
+        <p><label for="fullname">ПІБ:</label>
+          <input id="fullname" name="fullname" type="text" required></p>
+        <p><label for="email">Електронна пошта:</label>
+          <input id="email" name="email" type="email" required></p>
+        <p><label for="group">Група:</label>
+          <input id="group" name="group" type="text" value="КІУКІ-24-1" required></p>
+        <p><label for="course">Курс:</label>
+          <input id="course" name="course" type="number" min="1" max="6" value="3" required></p>
+        <p>Форма навчання:
+          <label><input type="radio" name="study" value="full-time" checked> Денна</label>
+          <label><input type="radio" name="study" value="part-time"> Заочна</label></p>
+        <p><label for="notes">Примітки:</label><br>
+          <textarea id="notes" name="notes" rows="2" cols="35"></textarea></p>
+        <p><label><input type="checkbox" name="confirm" required> Підтверджую правильність даних</label></p>
+        <p><button type="submit">Надіслати</button>
+          <button type="reset">Очистити</button></p>
+      </form>
+      <p><small>Демонстраційна форма: використовуйте умовні дані. Серверне збереження не передбачене.</small></p>
+    </section>
+    <section>
+      <h2>Навчальні матеріали</h2>
+      <figure>
+        <img src="assets/atom.svg" alt="Схематичне зображення атома" width="180" height="100">
+        <figcaption>Схематичне зображення атома</figcaption>
+      </figure>
+      <p><a href="materials.html#physics">Перейти до розділу «Фізика» &rarr;</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>Лабораторна робота №1, варіант №3. &copy; 2026</p>
+  </footer>
+</body>
+</html>
