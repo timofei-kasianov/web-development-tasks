@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WebStart — короткий путівник з HTML, CSS та JavaScript для початківців.">
+  <title>WebStart — путівник з веброзробки</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Web<span>Start</span></a>
+      <nav aria-label="Основна навігація">
+        <ul>
+          <li><a href="#topics">Технології</a></li>
+          <li><a href="#path">Маршрут</a></li>
+          <li><a href="#resources">Ресурси</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">ПЕРШІ КРОКИ У FRONT-END</p>
+          <h1 id="hero-title">Створи свій перший вебсайт.</h1>
+          <p class="lead">Три технології, одна мета: перетворити ідею на сторінку, якою зручно користуватися.</p>
+          <a class="button" href="#path">Почати навчання</a>
+        </div>
+        <div class="preview" aria-hidden="true">
+          <div class="preview-bar"><i></i><i></i><i></i><span>index.html</span></div>
+          <div class="preview-body">
+            <p>&lt;main&gt;</p>
+            <p class="indent">&lt;h1&gt; Привіт, світе! &lt;/h1&gt;</p>
+            <p class="indent">&lt;p&gt; Мій перший сайт &lt;/p&gt;</p>
+            <p>&lt;/main&gt;</p>
+            <div class="preview-card"><strong>Привіт, світе!</strong><span>Мій перший сайт</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="topics" aria-labelledby="topics-title">
+      <p class="eyebrow">01 / ОСНОВИ</p>
+      <h2 id="topics-title">Три складові вебу</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="tag html">HTML</span>
+          <h3>Структура</h3>
+          <p>Заголовки, абзаци, посилання та форми визначають зміст і семантику документа.</p>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Документація HTML</a>
+        </article>
+        <article class="card">
+          <span class="tag css">CSS</span>
+          <h3>Оформлення</h3>
+          <p>Кольори, відступи, сітки та медіазапити допомагають створити зручний адаптивний інтерфейс.</p>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">Документація CSS</a>
+        </article>
+        <article class="card">
+          <span class="tag js">JS</span>
+          <h3>Взаємодія</h3>
+          <p>JavaScript обробляє події та змінює DOM, роблячи вебсторінку інтерактивною.</p>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">Документація JavaScript</a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="path" aria-labelledby="path-title">
+      <p class="eyebrow">02 / ПРАКТИКА</p>
+      <h2 id="path-title">Маршрут до публікації</h2>
+      <div class="path-grid">
+        <ol class="steps">
+          <li><strong>Сплануй</strong><p>Обери тему, аудиторію та структуру сторінки.</p></li>
+          <li><strong>Розміть</strong><p>Створи HTML-документ із семантичними елементами.</p></li>
+          <li><strong>Оформи</strong><p>Додай CSS, перевір адаптивність і контраст.</p></li>
+          <li><strong>Опублікуй</strong><p>Збережи код у Git та розгорни сайт через GitHub Pages.</p></li>
+        </ol>
+        <aside class="tip" aria-labelledby="tip-title">
+          <h3 id="tip-title">Порада розробнику</h3>
+          <p>Починай з простої розмітки. Перевіряй клавіатурну навігацію, читабельність і роботу на вузькому екрані до додавання складних ефектів.</p>
+        </aside>
+      </div>
+    </section>
+    <section class="wrap section" id="resources" aria-labelledby="resources-title">
+      <p class="eyebrow">03 / КОРИСНІ ПОСИЛАННЯ</p>
+      <h2 id="resources-title">Інструменти для самоперевірки</h2>
+      <ul class="resources">
+        <li><a href="https://validator.w3.org/nu/">Nu HTML Checker</a> — коректність HTML.</li>
+        <li><a href="https://pagespeed.web.dev/">PageSpeed Insights</a> — швидкодія.</li>
+        <li><a href="https://wave.webaim.org/">WAVE</a> — доступність.</li>
+        <li><a href="https://docs.github.com/en/pages">GitHub Pages</a> — публікація.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>WebStart · Навчальний проєкт · 2026</p>
+      <a href="https://github.com/timofei-kasianov/web-development-tasks">Вихідний код на GitHub</a>
+      <a href="#top">На початок</a>
+    </div>
+  </footer>
+</body>
+</html>
