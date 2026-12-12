@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font: 16px/1.5 system-ui, sans-serif;
+  color: #172e43; background: #edf3f7;
+}
+header { background: #16364b; color: white; padding: 28px max(20px, calc((100% - 900px)/2)); }
+h1 { margin: 4px 0; font-size: clamp(26px, 5vw, 38px); }
+header p { margin: 4px 0; }
+.eyebrow { font-size: 12px; letter-spacing: 1px; }
+main {
+  max-width: 940px; margin: 24px auto; padding: 0 20px;
+  display: grid; grid-template-columns: 1fr 0.85fr; gap: 20px;
+  align-items: start;
+}
+.panel {
+  background: white; border: 1px solid #cedde7;
+  border-radius: 14px; padding: 24px;
+}
+h2 { margin: 0 0 16px; font-size: 21px; }
+label { display: block; font-weight: 600; margin-bottom: 5px; }
+select, button { font: inherit; border-radius: 8px; }
+select { width: 100%; padding: 10px; color: inherit; border: 1px solid #8ca4b5; background: white; }
+button { cursor: pointer; border: 0; padding: 10px 16px; background: #175b86; color: white; font-weight: 600; }
+button:hover:not(:disabled) { background: #12496d; }
+button:focus-visible, select:focus-visible { outline: 3px solid #aa6500; outline-offset: 3px; }
+#status { min-height: 1.5em; font-weight: 700; margin: 18px 0 12px; }
+#board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; max-width: 340px; margin: 0 auto 20px; }
+.cell {
+  aspect-ratio: 1; padding: 0; font-size: clamp(30px, 7vw, 54px);
+  background: #edf3f7; color: #172e43; border: 1px solid #b9cddc;
+}
+.cell:hover:not(:disabled) { background: #dbe9f3; }
+.cell:disabled { cursor: default; opacity: 1; }
+.cell.x { color: #175b86; }
+.cell.o { color: #9a4315; }
+.cell.win { background: #d4f2df; border: 2px solid #28764b; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 16px; }
+.stats div { padding: 12px; background: #e9f1f7; border-radius: 8px; }
+dt { font-size: 14px; } dd { margin: 0; font-size: 28px; font-weight: 700; }
+.secondary { background: #e9f1f7; color: #174565; margin-bottom: 24px; }
+.secondary:hover:not(:disabled) { background: #d8e6f1; }
+.muted, footer { color: #496378; }
+footer { text-align: center; padding: 0 20px 24px; font-size: 14px; }
+@media (max-width: 700px) {
+  main { grid-template-columns: 1fr; padding: 0 12px; }
+  .panel { padding: 18px; }
+}
