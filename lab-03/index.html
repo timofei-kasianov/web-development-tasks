@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аналіз успішності студентів</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <p>НАВЧАЛЬНИЙ ПОРТАЛ · ВЕБ-РОЗРОБКА</p>
+    <h1>Аналіз успішності студентів</h1>
+    <p>Лабораторна робота №3 · Варіант №5</p>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">Анкета студента</h2>
+      <p>Введіть прізвище та п'ять оцінок від 2 до 5.</p>
+      <form id="student-form">
+        <label for="surname">Прізвище</label>
+        <input id="surname" name="surname" required maxlength="80"
+               placeholder="Наприклад, Шевченко" autocomplete="off">
+        <fieldset>
+          <legend>Оцінки за дисциплінами</legend>
+          <div class="grades">
+            <label>Математика<input name="grade" type="number" min="2" max="5" step="1" required></label>
+            <label>Інформатика<input name="grade" type="number" min="2" max="5" step="1" required></label>
+            <label>Англійська<input name="grade" type="number" min="2" max="5" step="1" required></label>
+            <label>Фізика<input name="grade" type="number" min="2" max="5" step="1" required></label>
+            <label>Веб-розробка<input name="grade" type="number" min="2" max="5" step="1" required></label>
+          </div>
+        </fieldset>
+        <div class="actions">
+          <button type="submit">Додати студента</button>
+          <button type="button" id="random" class="secondary">Випадкові оцінки</button>
+        </div>
+      </form>
+      <p id="message" role="status">Дані ще не внесено.</p>
+    </section>
+    <section class="panel" aria-labelledby="summary-title">
+      <div class="heading">
+        <h2 id="summary-title">Зведення успішності</h2>
+        <button id="clear" type="button" class="secondary" disabled>Очистити все</button>
+      </div>
+      <p>Усього студентів: <strong id="total">0</strong></p>
+      <dl class="stats">
+        <div class="excellent"><dt>Відмінники</dt><dd id="excellent">0</dd></div>
+        <div class="good"><dt>Хорошисти</dt><dd id="good">0</dd></div>
+        <div class="average"><dt>Задовільно</dt><dd id="average">0</dd></div>
+        <div class="poor"><dt>Неуспішні</dt><dd id="poor">0</dd></div>
+      </dl>
+      <h3>Прізвища неуспішних студентів</h3>
+      <p id="no-poor">Немає.</p>
+      <ul id="poor-list" hidden></ul>
+      <h3>Відомість оцінок</h3>
+      <p id="empty">Додайте першого студента, щоб побачити таблицю.</p>
+      <div class="table-wrap" id="table-wrap" hidden>
+        <table>
+          <caption>Результати за п'ятьма дисциплінами у порядку анкети</caption>
+          <thead><tr><th scope="col">№</th><th scope="col">Прізвище</th>
+            <th scope="col">1</th><th scope="col">2</th><th scope="col">3</th>
+            <th scope="col">4</th><th scope="col">5</th><th scope="col">Категорія</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section class="panel rules">
+      <h2>Правила класифікації</h2>
+      <p>Відмінник — усі 5; хорошист — лише 4 і 5, не всі 5;
+        неуспішний — є 2; задовільно — є 3, але немає 2.</p>
+      <p>Дані зберігаються лише в пам'яті сторінки до її перезавантаження.</p>
+    </section>
+  </main>
+  <footer>ХНУРЕ · Касьянов Тимофій Володимирович · КІУКІ-24-1</footer>
+</body>
+</html>
