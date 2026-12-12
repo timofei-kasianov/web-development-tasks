@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Розклад платежів — ІДЗ №2</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">НАВЧАЛЬНИЙ ПРОЄКТ · JAVASCRIPT</p>
+      <h1>Розклад платежів</h1>
+      <p>Індивідуальне домашнє завдання №2</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">Параметри послуги</h2>
+      <form id="payment-form">
+        <label for="balance">Поточний баланс, грн</label>
+        <input id="balance" type="text" inputmode="decimal" required
+               placeholder="655,00" value="655">
+        <label for="date">Поточна дата</label>
+        <input id="date" type="date" min="1900-01-01" max="9999-12-31" required>
+        <label for="tariff">Місячний тариф, грн</label>
+        <input id="tariff" type="text" inputmode="decimal" required value="300">
+        <label for="day">День списання</label>
+        <select id="day" aria-describedby="day-help">
+          <option value="last" selected>Останній день місяця</option>
+        </select>
+        <p id="day-help" class="muted small">Якщо обраного дня немає в місяці, списання відбудеться в останній день.</p>
+        <div class="actions">
+          <button type="submit">Розрахувати</button>
+          <button type="button" id="example" class="secondary">Приклад</button>
+          <button type="button" id="reset-button" class="secondary">Скинути</button>
+        </div>
+        <p id="error" role="alert" hidden></p>
+      </form>
+      <p class="muted small">Баланс вважається доступним до списання за поточну дату. Тариф незмінний, інших операцій немає.</p>
+    </section>
+    <section class="panel" aria-labelledby="result-title">
+      <h2 id="result-title">Результат розрахунку</h2>
+      <div id="result" hidden>
+        <div class="deadline" role="status">
+          <span>Поповнити рахунок до</span>
+          <strong id="due"></strong>
+          <span id="due-note"></span>
+        </div>
+        <dl class="stats">
+          <div><dt>Поповнення на місячний тариф</dt><dd id="topup"></dd></div>
+          <div><dt>Оплачені списання</dt><dd id="covered"></dd></div>
+          <div><dt>Залишок перед наступним платежем</dt><dd id="remaining"></dd></div>
+          <div><dt>Фактично бракує</dt><dd id="shortfall"></dd></div>
+        </dl>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Таблиця майбутніх платежів">
+          <table>
+            <caption>Графік майбутніх списань</caption>
+            <thead><tr><th scope="col">Дата</th><th scope="col">Сума</th><th scope="col">Залишок</th><th scope="col">Стан</th></tr></thead>
+            <tbody id="schedule"></tbody>
+          </table>
+        </div>
+        <p class="muted small">Сума поповнення за умовою ІДЗ дорівнює місячному тарифу. Фактична нестача показана окремо.</p>
+      </div>
+      <p id="empty" class="muted">Заповніть параметри та натисніть «Розрахувати».</p>
+    </section>
+  </main>
+  <footer>Касьянов Тимофій Володимирович · КІУКІ-24-1</footer>
+</body>
+</html>

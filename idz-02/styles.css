@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif;
+  color: #172e43; background: #edf3f7; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header { background: #16364b; color: white; padding: 28px 0; }
+h1 { margin: 4px 0; font-size: clamp(28px, 5vw, 40px); }
+header p { margin: 4px 0; }
+.eyebrow { font-size: 12px; letter-spacing: 1px; }
+main.wrap { display: grid; grid-template-columns: 0.85fr 1.15fr;
+  gap: 20px; align-items: start; margin: 24px auto; }
+.panel { min-width: 0; background: white; border: 1px solid #cedde7;
+  border-radius: 14px; padding: 24px; }
+h2 { margin: 0 0 18px; font-size: 21px; }
+label { display: block; font-weight: 600; margin: 13px 0 5px; }
+input, select, button { font: inherit; border-radius: 8px; }
+input, select { width: 100%; min-width: 0; padding: 10px;
+  color: inherit; border: 1px solid #8ca4b5; background: white; }
+button { cursor: pointer; border: 0; padding: 10px 15px;
+  background: #175b86; color: white; font-weight: 600; }
+button:hover { background: #12496d; }
+.secondary { background: #e9f1f7; color: #174565; }
+.secondary:hover { background: #d8e6f1; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+:focus-visible { outline: 3px solid #aa6500; outline-offset: 3px; }
+.muted, footer { color: #496378; }
+.small { font-size: 14px; }
+#error { background: #fce6e6; color: #8a2020; padding: 10px;
+  border-radius: 8px; }
+.deadline { display: grid; gap: 3px; background: #e0f1ea;
+  border: 1px solid #a6d2bd; color: #184d36; border-radius: 10px;
+  padding: 16px; }
+.deadline strong { font-size: clamp(26px, 5vw, 36px); line-height: 1.25; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+  margin: 16px 0; }
+.stats div { padding: 12px; background: #e9f1f7; border-radius: 8px; }
+dt { font-size: 14px; } dd { margin: 4px 0 0; font-size: 21px;
+  font-weight: 700; overflow-wrap: anywhere; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+caption { text-align: left; font-weight: 700; padding: 8px 0; }
+th, td { text-align: left; padding: 9px 7px; white-space: nowrap;
+  border-bottom: 1px solid #dbe5ec; }
+th { background: #e3edf4; }
+tr.due { background: #fff1dd; color: #804500; font-weight: 600; }
+footer { text-align: center; padding: 0 20px 24px; font-size: 14px; }
+@media (max-width: 760px) {
+  main.wrap { grid-template-columns: 1fr; padding: 0 12px; }
+  .panel { padding: 18px; }
+}
+@media (max-width: 360px) { .stats { grid-template-columns: 1fr; } }
