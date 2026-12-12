@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Навчальний портал | Реєстрація</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Внутрішня таблиця стилів */
+    #intro { border-top: 4px solid #3764b5; }
+    .intro-note { font-style: italic; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <strong>STUDY / HUB</strong>
+    <span>Веб-розробка · Лабораторна №2</span>
+  </header>
+  <main class="layout">
+    <div class="column">
+      <section class="card" id="intro">
+        <p class="eyebrow">КІУКІ-24-1 · Варіант 4</p>
+        <h1>Навчайся. Розвивайся.</h1>
+        <p>Навчальний портал об'єднує матеріали з веб-розробки, практичні завдання та корисні ресурси.</p>
+        <p class="intro-note">Створіть демонстраційний обліковий запис, щоб перевірити роботу CSS.</p>
+        <p style="color: #245a86; font-weight: bold;">HTML + CSS без JavaScript</p>
+      </section>
+      <section class="card">
+        <h2>Навчальні матеріали</h2>
+        <div class="float-icon" aria-hidden="true">CSS</div>
+        <p>Каскадні таблиці стилів визначають вигляд HTML-елементів. Цей текст обтікає блок зліва завдяки властивості float.</p>
+        <p>Вивчайте селектори, каскад, блокову модель та позиціонування.</p>
+      </section>
+      <section class="card">
+        <h2>Практичні завдання</h2>
+        <p>Створення стилів, форматування тексту та оформлення інтерактивних елементів.</p>
+        <p>Перевірте, як змінюються кольори полів форми під час введення даних.</p>
+      </section>
+      <section class="card">
+        <h2>Самостійна робота</h2>
+        <p>Спробуйте змінити колір, відступи або ширину елементів у зовнішній таблиці стилів.</p>
+      </section>
+      <section class="card">
+        <h2>Підготовка до захисту</h2>
+        <p>Поясніть різницю між абсолютним та фіксованим позиціонуванням і специфічність селекторів.</p>
+      </section>
+    </div>
+    <section class="registration" aria-labelledby="form-title">
+      <p class="eyebrow">Демонстраційна форма</p>
+      <h2 id="form-title">Реєстрація</h2>
+      <p class="hint">Поля зі зірочкою обов'язкові.</p>
+      <form action="#registered" method="get">
+        <label class="field">Ім'я *
+          <input type="text" required minlength="2" placeholder="Наприклад, Олена" autocomplete="off">
+        </label>
+        <label class="field">Електронна пошта *
+          <input type="email" required placeholder="student@example.com" autocomplete="off">
+        </label>
+        <label class="field">Пароль * (від 8 символів)
+          <input type="password" required minlength="8" placeholder="Демонстраційний пароль" autocomplete="new-password">
+        </label>
+        <label class="field">Телефон (необов'язково)
+          <input type="tel" pattern="[0-9]{10}" placeholder="10 цифр" autocomplete="off">
+        </label>
+        <button type="submit">Перевірити реєстрацію</button>
+        <p id="registered" role="status">Форму пройдено. Дані не збережено.</p>
+      </form>
+      <p class="hint">Використовуйте умовні дані. Серверної реєстрації немає.</p>
+    </section>
+    <div class="column">
+      <section class="card">
+        <h2>Стани полів</h2>
+        <p class="legend invalid">Некоректне або порожнє обов'язкове поле</p>
+        <p class="legend valid">Коректно заповнене поле</p>
+        <p class="legend optional">Порожнє необов'язкове поле</p>
+        <p>Суцільна рамка — обов'язкове поле; пунктирна — необов'язкове.</p>
+      </section>
+      <section class="card">
+        <h2>Позиціонування</h2>
+        <p>Прокрутіть сторінку вниз. Форма залишиться на місці, оскільки для неї встановлено position: fixed.</p>
+      </section>
+      <section class="card">
+        <h2>Корисні ресурси</h2>
+        <p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS">MDN: CSS</a></p>
+        <p><a href="https://knureigs.github.io/itech/lb/ITech1_CSS/index.html">Методичні вказівки</a></p>
+        <p><a href="../lab-01/">Лабораторна робота №1</a></p>
+      </section>
+      <section class="card">
+        <h2>Перевірка результату</h2>
+        <p>Введіть коректну пошту та пароль від восьми символів. Рамки змінять колір із червоного на зелений.</p>
+      </section>
+      <section class="card">
+        <h2>Веб-розробка</h2>
+        <p>Автор: Касьянов Тимофій Володимирович. Група КІУКІ-24-1.</p>
+      </section>
+    </div>
+  </main>
+  <footer>Навчальний проєкт · ХНУРЕ · 2026</footer>
+</body>
+</html>
