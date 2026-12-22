@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS — лабораторна робота №2, варіант 3</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Внутрішня таблиця стилів */
+    .intro-text { max-width: 68ch; }
+    #intro strong { color: #163b70; }
+    .custom-list li:hover { background-color: #edf5ff; }
+  </style>
+</head>
+<body>
+  <header id="top" class="page-header">
+    <div class="wrap">
+      <span class="variant">Варіант 3</span>
+      <p class="eyebrow">Веб-розробка · Лабораторна робота №2</p>
+      <h1>Каскадні таблиці стилів</h1>
+      <p>Власні маркери списку та розташування елементів за допомогою Flexbox.</p>
+      <nav aria-label="Розділи роботи">
+        <a href="#intro">Огляд</a>
+        <a href="#markers">Маркери</a>
+        <a href="#flexbox">Flexbox</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap content">
+    <section id="intro" class="panel intro">
+      <h2>Принципи CSS</h2>
+      <aside class="float-note">
+        <strong>CSS</strong>
+        <p>Структура — HTML, оформлення — CSS.</p>
+      </aside>
+      <p class="intro-text">Таблиці стилів визначають вигляд вебсторінки:
+        кольори, відступи, шрифти та розміщення елементів.
+        <strong>Селектори</strong> дають змогу застосовувати правила
+        до окремих елементів або груп.</p>
+      <p class="intro-text">Ця сторінка використовує зовнішній файл,
+        внутрішній контейнер стилів і
+        <span style="color: #075a9e; font-weight: 700;">inline-стиль</span>.
+        Праворуч (на малому екрані — ліворуч) текст обтікає блок
+        із властивістю float.</p>
+    </section>
+
+    <div class="examples">
+      <section id="markers" class="panel">
+        <h2>Власні маркери списку</h2>
+        <p>Розділи, необхідні для роботи з CSS:</p>
+        <ul class="custom-list">
+          <li>Способи підключення стилів</li>
+          <li>Селектори та каскад</li>
+          <li>Блокова модель</li>
+          <li>Позиціонування та float</li>
+          <li>Flexbox і адаптивна верстка</li>
+        </ul>
+        <p class="hint">Замість стандартної крапки використано ромб,
+          створений псевдоелементом <code>::before</code>.</p>
+      </section>
+
+      <section id="flexbox" class="panel">
+        <h2>Композиція Flexbox</h2>
+        <p>Два ряди по три елементи. Середній блок у верхньому
+          ряду має подвійну висоту.</p>
+        <figure>
+          <div class="flex-demo" role="img"
+               aria-label="Три сині блоки у верхньому ряду; центральний удвічі вищий. Три однакові блоки в нижньому ряду.">
+            <div class="flex-row">
+              <span class="tile"></span>
+              <span class="tile tile-tall"></span>
+              <span class="tile"></span>
+            </div>
+            <div class="flex-row">
+              <span class="tile"></span>
+              <span class="tile"></span>
+              <span class="tile"></span>
+            </div>
+          </div>
+          <figcaption>Розташування за зразком варіанта 3.</figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap page-footer">
+    <p>Касьянов Тимофій Володимирович · КІУКІ-24-1</p>
+    <a href="#top">До початку сторінки</a>
+  </footer>
+</body>
+</html>
