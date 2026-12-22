@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Генератор даних | Лабораторна №3</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="wrap">
+      <p class="eyebrow">Веб-розробка · Лабораторна робота №3 · Варіант 4</p>
+      <h1>Генератор даних</h1>
+      <p>Імітація вимірювань температури, вологості та тиску.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="panel" aria-labelledby="settings-title">
+      <h2 id="settings-title">Налаштування генерації</h2>
+      <form id="generator-form">
+        <div class="field">
+          <label for="interval">Інтервал, с</label>
+          <input id="interval" type="number" min="1" max="60" step="1"
+                 required placeholder="1–60" aria-describedby="interval-hint">
+        </div>
+        <div class="actions">
+          <button type="submit" id="start">Почати</button>
+          <button type="button" id="stop" class="secondary" disabled>
+            Зупинити
+          </button>
+          <button type="button" id="clear" class="secondary">
+            Очистити
+          </button>
+        </div>
+      </form>
+      <p class="hint" id="interval-hint">Вкажіть ціле число від 1 до 60 секунд.</p>
+      <p id="status" class="status" role="status">
+        <span class="status-dot"></span>
+        <span id="status-text">Очікування запуску</span>
+      </p>
+      <noscript><p class="hint">Для генерації увімкніть JavaScript.</p></noscript>
+    </section>
+
+    <section id="results" class="panel" aria-labelledby="results-title" hidden>
+      <div class="results-heading">
+        <h2 id="results-title">Згенеровані показники</h2>
+        <p>Рядків: <output id="count">0</output></p>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Таблиця даних">
+        <table>
+          <caption>Випадкові показники датчиків (симуляція)</caption>
+          <thead>
+            <tr>
+              <th scope="col">№</th>
+              <th scope="col">Час</th>
+              <th scope="col">Температура, °C</th>
+              <th scope="col">Вологість, %</th>
+              <th scope="col">Тиск, гПа</th>
+            </tr>
+          </thead>
+          <tbody id="data-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Касьянов Тимофій Володимирович · КІУКІ-24-1</footer>
+</body>
+</html>
