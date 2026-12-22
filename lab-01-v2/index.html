@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Студентський довідник</title>
+</head>
+<body>
+  <header>
+    <h1>Студентський довідник</h1>
+    <p>Навчальні матеріали, групи та погода.</p>
+    <nav aria-label="Основна навігація">
+      <a href="index.html" aria-current="page">Головна</a> |
+      <a href="materials.html">Навчальні матеріали</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Хімія</h2>
+      <p>Хімічна реакція <strong>ортофосфорної</strong><br>
+        кислоти: P<sub>2</sub>O<sub>5</sub>+3H<sub>2</sub>O&rarr;H<sub>3</sub>PO<sub>4</sub>
+      </p>
+      <p><em>Примітка:</em> вище відтворено запис із методичних вказівок.
+        Збалансоване рівняння:
+        P<sub>2</sub>O<sub>5</sub>+3H<sub>2</sub>O&rarr;2H<sub>3</sub>PO<sub>4</sub>.
+        Фосфат-іон: PO<sub>4</sub><sup>3&minus;</sup>.
+      </p>
+    </section>
+    <section>
+      <h2>Розподіл навчальних груп за траєкторіями</h2>
+      <p>Умовний приклад дворівневого списку.</p>
+      <ul>
+        <li>Перша траєкторія
+          <ul>
+            <li>КІУКІ-24-1</li>
+            <li>КІУКІ-24-2</li>
+          </ul>
+        </li>
+        <li>Друга траєкторія
+          <ul>
+            <li>КІУКІ-24-3</li>
+            <li>КІУКІ-24-4</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <section>
+      <h2>Прогноз погоди</h2>
+      <figure>
+        <img src="assets/weather.png" width="160" height="100"
+             alt="Сонце, хмара та краплі дощу">
+        <figcaption>Умовні позначення погоди.</figcaption>
+      </figure>
+      <table>
+        <caption>Харків: навчальний приклад, не актуальний прогноз</caption>
+        <thead>
+          <tr>
+            <th scope="col">День</th>
+            <th scope="col">Температура вдень</th>
+            <th scope="col">Вітер, м/с</th>
+            <th scope="col">Погода</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Понеділок</td><td>+12 &deg;C</td><td>3</td><td>Ясно</td></tr>
+          <tr><td>Вівторок</td><td>+10 &deg;C</td><td>4</td><td>Хмарно</td></tr>
+          <tr><td>Середа</td><td>+8 &deg;C</td><td>5</td><td>Дощ</td></tr>
+          <tr><td>Четвер</td><td>+9 &deg;C</td><td>2</td><td>Мінлива хмарність</td></tr>
+          <tr><td>П'ятниця</td><td>+11 &deg;C</td><td>3</td><td>Ясно</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Пошук навчальних матеріалів</h2>
+      <form action="https://www.google.com/search" method="get" role="search">
+        <label for="query">Пошуковий запит:</label>
+        <input type="search" id="query" name="q" required
+               placeholder="Наприклад, HTML5">
+        <button type="submit">Знайти</button>
+        <button type="reset">Очистити</button>
+      </form>
+      <p>Запит надсилається до Google; результати відкриються в цій вкладці.
+        <a href="materials.html">Переглянути матеріали цього сайту &rarr;</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>Касьянов Тимофій Володимирович, КІУКІ-24-1. ЛР №1, варіант 2.</p>
+  </footer>
+</body>
+</html>
