@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Класична логічна головоломка: розташуйте п'ятнадцять кісток за порядком.">
+  <title>П’ятнашки — ІДЗ №2</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="meta">Веб-розробка · ІДЗ №2</p>
+      <h1>П’ятнашки</h1>
+      <p>Розташуйте числа від 1 до 15 по порядку, переміщаючи кістки в порожню клітинку.</p>
+    </div>
+  </header>
+  <main class="wrap layout">
+    <section class="game-panel" aria-labelledby="game-title">
+      <div class="panel-head">
+        <h2 id="game-title">Ігрове поле</h2>
+        <p class="moves">Ходів: <strong id="moves">0</strong></p>
+      </div>
+      <div id="board" class="board" role="group" aria-label="Поле 4 на 4" tabindex="0"></div>
+      <p id="status" role="status">Готування поля…</p>
+      <div class="actions">
+        <button type="button" id="new-game">Нова гра</button>
+        <button type="button" id="restart" class="secondary">Почати спочатку</button>
+      </div>
+    </section>
+    <aside class="guide">
+      <h2>Мета гри</h2>
+      <div class="target" role="img" aria-label="Потрібний порядок: числа 1–15, порожня клітинка праворуч унизу">
+        <span>1</span><span>2</span><span>3</span><span>4</span>
+        <span>5</span><span>6</span><span>7</span><span>8</span>
+        <span>9</span><span>10</span><span>11</span><span>12</span>
+        <span>13</span><span>14</span><span>15</span><span class="empty"></span>
+      </div>
+      <h2>Керування</h2>
+      <p>Натисніть кістку, що сусідить із порожньою клітинкою по горизонталі або вертикалі.</p>
+      <p>З клавіатури: перейдіть до поля клавішею Tab і використовуйте стрілки для переміщення порожньої клітинки.</p>
+      <p class="hint">Нова гра створює випадкову розв’язувану позицію. Нерозв’язувані перестановки відкидаються.</p>
+    </aside>
+  </main>
+  <footer class="wrap">Касьянов Тимофій Володимирович · КІУКІ-24-1</footer>
+</body>
+</html>

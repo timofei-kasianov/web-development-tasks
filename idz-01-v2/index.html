@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Навчальний калькулятор шифру Цезаря для українського та англійського алфавітів.">
+  <title>Шифр Цезаря — ІДЗ №1</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="meta">Веб-розробка · ІДЗ №1</p>
+      <h1>Шифр Цезаря</h1>
+      <p>Зашифруйте або відновіть текст за допомогою циклічного зсуву літер.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="panel" aria-labelledby="tool-title">
+      <h2 id="tool-title">Перетворення тексту</h2>
+      <form id="cipher-form">
+        <div class="fields">
+          <div>
+            <label for="source">Вхідний текст</label>
+            <textarea id="source" rows="6" required placeholder="Введіть текст…" spellcheck="false"></textarea>
+          </div>
+          <div>
+            <label for="result">Результат</label>
+            <textarea id="result" rows="6" readonly placeholder="Тут з'явиться результат" spellcheck="false"></textarea>
+          </div>
+        </div>
+        <div class="actions">
+          <div class="key-field">
+            <label for="key">Ключ (зсув)</label>
+            <input id="key" type="number" value="3" step="1" required>
+          </div>
+          <button type="submit" name="operation" value="encrypt">Зашифрувати</button>
+          <button type="submit" name="operation" value="decrypt" class="secondary">Розшифрувати</button>
+          <button type="button" id="example" class="secondary">Приклад</button>
+          <button type="reset" class="quiet">Очистити</button>
+        </div>
+        <p id="status" role="status">Введіть текст і цілий ключ.</p>
+      </form>
+    </section>
+    <section class="explanation" aria-labelledby="about-title">
+      <h2 id="about-title">Як працює зсув</h2>
+      <div class="example">
+        <span>А Б В Г Ґ</span>
+        <span class="arrow" aria-hidden="true">→</span>
+        <span>Г Ґ Д Е Є</span>
+      </div>
+      <p>Підтримуються український (33 літери) та англійський (26 літер)
+        алфавіти, великі й малі літери. Пробіли, цифри та розділові знаки
+        залишаються без змін. Ключ може бути від’ємним.</p>
+      <p class="note">Це навчальний шифр, а не засіб захисту конфіденційних даних.</p>
+    </section>
+  </main>
+  <footer class="wrap">Касьянов Тимофій Володимирович · КІУКІ-24-1</footer>
+</body>
+</html>
